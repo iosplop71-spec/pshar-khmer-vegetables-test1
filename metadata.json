@@ -1,0 +1,6 @@
+{
+  "name": "ផ្សារបន្លែខ្មែរសុវត្ថិភាព - Safe Khmer Vegetables",
+  "description": "ផ្សព្វផ្សាយ និងផ្គត់ផ្គង់បន្លែផ្លែឈើសុវត្ថិភាព ដាំដុះក្នុងសំណាញ់ អនុវត្តតាមស្តង់ដារ CAM-GAP លក់ដុំ និងរាយ ដឹកជូនដល់ផ្ទះ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
